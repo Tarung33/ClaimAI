@@ -1,0 +1,33 @@
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+    padding: 2rem 0;
+}
+
+.footer {
+    background: var(--gray-900);
+    color: var(--gray-400);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.footer-disclaimer {
+    font-size: 0.8125rem;
+    max-width: 800px;
+    margin: 0 auto 0.75rem;
+    line-height: 1.5;
+}
+
+.footer-disclaimer strong {
+    color: var(--warning-500);
+}
+
+.footer-copyright {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+}

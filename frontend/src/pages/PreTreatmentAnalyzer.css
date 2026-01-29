@@ -1,0 +1,180 @@
+.pre-treatment-page {
+    padding-bottom: 3rem;
+}
+
+.analyzer-main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+@media (min-width: 1024px) {
+    .analyzer-main-grid {
+        grid-template-columns: 380px 1fr;
+    }
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+.analyze-submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Summary Cards */
+.summary-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.summary-card-small {
+    padding: 1.5rem;
+    border-radius: var(--radius-xl);
+    background: var(--gray-100);
+    border: 1px solid var(--gray-300);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: all var(--transition-fast);
+}
+
+.summary-card-small:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-glow);
+}
+
+.summary-label {
+    font-size: 0.8125rem;
+    color: var(--gray-500);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.summary-amount {
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+.summary-card-small.covered .summary-amount {
+    color: var(--success-500);
+}
+
+.summary-card-small.patient .summary-amount {
+    color: var(--error-500);
+}
+
+.summary-card-small.total .summary-amount {
+    color: white;
+}
+
+/* Table Design */
+.breakdown-table-card h3 {
+    margin-bottom: 1.5rem;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.analysis-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.analysis-table th {
+    text-align: left;
+    padding: 1rem;
+    font-size: 0.875rem;
+    color: var(--gray-500);
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.analysis-table td {
+    padding: 1.25rem 1rem;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--gray-800);
+}
+
+.covered-val {
+    font-weight: 700;
+    color: var(--success-500);
+}
+
+.status-pill {
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-pill.full {
+    background: var(--success-50);
+    color: var(--success-500);
+}
+
+.status-pill.partial {
+    background: var(--warning-50);
+    color: var(--warning-500);
+}
+
+.status-pill.not-covered {
+    background: var(--error-50);
+    color: var(--error-500);
+}
+
+/* Alerts */
+.alerts-card {
+    border-left: 4px solid var(--primary-500);
+}
+
+.alerts-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.alerts-list li {
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--gray-700);
+}
+
+.alerts-list li::before {
+    content: "!";
+    position: absolute;
+    left: 0;
+    color: var(--primary-500);
+    font-weight: 900;
+}
+
+.tip-box {
+    margin-top: 2rem;
+    padding: 1.25rem;
+    background: var(--gray-100);
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius-lg);
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    color: var(--gray-500);
+    font-size: 0.875rem;
+}
+
+.tip-box svg {
+    color: var(--primary-500);
+    flex-shrink: 0;
+}
